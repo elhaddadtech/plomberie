@@ -276,7 +276,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: 'Salma E.',
-    location: { fr: 'Riad · Guéliz', ar: 'رياض · كليز' },
+    location: { fr: 'Petite villa · Guéliz', ar: 'فيلا صغيرة · كليز' },
     text: {
       fr: 'Une cascade magnifique et parfaitement intégrée à notre patio. Un vrai savoir-faire.',
       ar: 'شلال رائع ومندمج تماماً مع فناء منزلنا. خبرة حقيقية.',
@@ -300,8 +300,8 @@ export interface Stat {
 }
 
 export const stats: Stat[] = [
-  { value: '12+', label: { fr: 'années d’expérience', ar: 'سنوات من الخبرة' } },
-  { value: '350+', label: { fr: 'chantiers réalisés', ar: 'مشروع منجز' } },
+  { value: '20+', label: { fr: 'années d’expérience', ar: 'سنوات من الخبرة' } },
+  { value: '150+', label: { fr: 'chantiers réalisés', ar: 'مشروع منجز' } },
   { value: '98%', label: { fr: 'clients satisfaits', ar: 'زبون راضٍ' } },
   { value: '24/7', label: { fr: 'assistance WhatsApp', ar: 'مساعدة عبر واتساب' } },
 ]
