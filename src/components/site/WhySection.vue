@@ -52,12 +52,12 @@ import SectionHeading from './SectionHeading.vue'
         >
           <div class="relative overflow-hidden rounded-t-xl">
             <img
-              :src="IMAGES.heating"
-              alt="Chauffage de surface à tubes cuivre, finitions invisibles"
+              :src="IMAGES.w4"
+              alt="Cascade moderne à flux fluide et recyclage d'eau intégré"
               class="aspect-[16/10] w-full object-cover"
               loading="lazy"
               width="1200"
-              height="674"
+              height="1600"
             />
             <div
               class="absolute inset-0 bg-gradient-to-t from-navy/40 to-transparent"

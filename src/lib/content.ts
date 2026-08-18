@@ -20,16 +20,24 @@ const IMG_BASE = '/images'
 
 export const IMAGES = {
   waterfall: `${IMG_BASE}/waterfall.jpg`,
-  heating: `${IMG_BASE}/heating.jpg`,
-  pumping: `${IMG_BASE}/pumping.jpg`,
-  pool: `${IMG_BASE}/pool.jpg`,
+  w1: `${IMG_BASE}/img1.jpeg`,
+  w2: `${IMG_BASE}/img2.jpeg`,
+  w3: `${IMG_BASE}/img3.jpeg`,
+  w4: `${IMG_BASE}/img4.jpeg`,
+  w5: `${IMG_BASE}/img5.jpeg`,
+  w6: `${IMG_BASE}/img6.jpeg`,
+  w7: `${IMG_BASE}/img7.jpeg`,
 }
 
 export const IMAGE_DIMENSIONS: Record<keyof typeof IMAGES, { width: number; height: number }> = {
   waterfall: { width: 1200, height: 674 },
-  heating: { width: 1200, height: 674 },
-  pumping: { width: 1200, height: 1503 },
-  pool: { width: 1200, height: 1497 },
+  w1: { width: 1200, height: 1600 },
+  w2: { width: 1200, height: 1600 },
+  w3: { width: 1200, height: 1600 },
+  w4: { width: 1200, height: 1600 },
+  w5: { width: 1200, height: 1600 },
+  w6: { width: 1200, height: 1600 },
+  w7: { width: 1200, height: 1600 },
 }
 
 export const WHATSAPP_URL = 'https://wa.me/212614642761'
@@ -52,9 +60,9 @@ export const services: Service[] = [
   {
     id: 'domestic',
     icon: Droplets,
-    image: IMAGES.waterfall,
-    width: IMAGE_DIMENSIONS.waterfall.width,
-    height: IMAGE_DIMENSIONS.waterfall.height,
+    image: IMAGES.w1,
+    width: IMAGE_DIMENSIONS.w1.width,
+    height: IMAGE_DIMENSIONS.w1.height,
     title: { fr: 'Plomberie domestique', ar: 'السباكة المنزلية' },
     description: {
       fr: 'Réparation de fuites, installation de salles de bain, mitigeurs et chauffe-eaux pour maisons et appartements.',
@@ -69,9 +77,9 @@ export const services: Service[] = [
   {
     id: 'pool',
     icon: Waves,
-    image: IMAGES.pool,
-    width: IMAGE_DIMENSIONS.pool.width,
-    height: IMAGE_DIMENSIONS.pool.height,
+    image: IMAGES.w2,
+    width: IMAGE_DIMENSIONS.w2.width,
+    height: IMAGE_DIMENSIONS.w2.height,
     title: { fr: 'Construction de piscines', ar: 'بناء المسابح' },
     description: {
       fr: 'Structures en fer robustes et circuits PVC précis, pensés pour prévenir toute fuite et garantir la durabilité.',
@@ -86,9 +94,9 @@ export const services: Service[] = [
   {
     id: 'heating',
     icon: Thermometer,
-    image: IMAGES.heating,
-    width: IMAGE_DIMENSIONS.heating.width,
-    height: IMAGE_DIMENSIONS.heating.height,
+    image: IMAGES.w3,
+    width: IMAGE_DIMENSIONS.w3.width,
+    height: IMAGE_DIMENSIONS.w3.height,
     title: { fr: 'Chauffage de surface', ar: 'التدفئة السطحية' },
     description: {
       fr: 'Systèmes de chauffage innovants pour murs et assises : tubes en cuivre et isolation thermique avancée.',
@@ -103,9 +111,9 @@ export const services: Service[] = [
   {
     id: 'waterfall',
     icon: ShowerHead,
-    image: IMAGES.waterfall,
-    width: IMAGE_DIMENSIONS.waterfall.width,
-    height: IMAGE_DIMENSIONS.waterfall.height,
+    image: IMAGES.w4,
+    width: IMAGE_DIMENSIONS.w4.width,
+    height: IMAGE_DIMENSIONS.w4.height,
     title: { fr: 'Cascades modernes', ar: 'الشلالات العصرية' },
     description: {
       fr: 'Cascades décoratives à flux fluide, avec systèmes de drainage et de recyclage de l’eau intégrés.',
@@ -120,9 +128,9 @@ export const services: Service[] = [
   {
     id: 'pumping',
     icon: Gauge,
-    image: IMAGES.pumping,
-    width: IMAGE_DIMENSIONS.pumping.width,
-    height: IMAGE_DIMENSIONS.pumping.height,
+    image: IMAGES.w5,
+    width: IMAGE_DIMENSIONS.w5.width,
+    height: IMAGE_DIMENSIONS.w5.height,
     title: { fr: 'Stations de pompage', ar: 'محطات الضخ' },
     description: {
       fr: 'Pompes verticales sur socles en béton, réseaux de filtres et vannes de régulation pour une pression idéale.',
@@ -149,9 +157,9 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'waterfall-project',
-    image: IMAGES.waterfall,
-    width: IMAGE_DIMENSIONS.waterfall.width,
-    height: IMAGE_DIMENSIONS.waterfall.height,
+    image: IMAGES.w6,
+    width: IMAGE_DIMENSIONS.w6.width,
+    height: IMAGE_DIMENSIONS.w6.height,
     title: { fr: 'Cascade décorative', ar: 'شلال ديكوري' },
     description: {
       fr: 'Maître Abdelhadi règle la buse métallique d’une cascade pour un écoulement fluide et uniforme.',
@@ -165,9 +173,9 @@ export const projects: Project[] = [
   },
   {
     id: 'heating-project',
-    image: IMAGES.heating,
-    width: IMAGE_DIMENSIONS.heating.width,
-    height: IMAGE_DIMENSIONS.heating.height,
+    image: IMAGES.w7,
+    width: IMAGE_DIMENSIONS.w7.width,
+    height: IMAGE_DIMENSIONS.w7.height,
     title: { fr: 'Chauffage mural & assises', ar: 'تدفئة الجدران والمقاعد' },
     description: {
       fr: 'Tubes en cuivre avec isolation thermique et acoustique en liège, invisibles derrière les finitions.',
@@ -181,9 +189,9 @@ export const projects: Project[] = [
   },
   {
     id: 'pumping-project',
-    image: IMAGES.pumping,
-    width: IMAGE_DIMENSIONS.pumping.width,
-    height: IMAGE_DIMENSIONS.pumping.height,
+    image: IMAGES.w5,
+    width: IMAGE_DIMENSIONS.w5.width,
+    height: IMAGE_DIMENSIONS.w5.height,
     title: { fr: 'Station de pompage & filtration', ar: 'محطة ضخ وتصفية' },
     description: {
       fr: 'Pompes verticales sur socles en béton, réseau PVC étanche et filtres multi-étages.',
@@ -197,9 +205,9 @@ export const projects: Project[] = [
   },
   {
     id: 'pool-project',
-    image: IMAGES.pool,
-    width: IMAGE_DIMENSIONS.pool.width,
-    height: IMAGE_DIMENSIONS.pool.height,
+    image: IMAGES.w2,
+    width: IMAGE_DIMENSIONS.w2.width,
+    height: IMAGE_DIMENSIONS.w2.height,
     title: { fr: 'Construction de piscine', ar: 'إنجاز مسبح' },
     description: {
       fr: 'Armature en fer solide et premiers circuits PVC pour garantir la robustesse et prévenir les fuites.',
